@@ -1,0 +1,51 @@
+<div align="center">
+
+<img src="assets/banner.gif" width="100%" alt="Matt Tang banner" />
+
+<a href="https://www.linkedin.com/in/matthew-j-tang/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.instagram.com/matts.pihs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
+</div>
+
+---
+
+## 🛠️ About me
+- 🎓 Third-year **mechanical engineering** student at the **University of Florida**
+- 🔥 Interested in **propulsion, manufacturing, and hands-on testing**
+- 🧗 Outside of engineering: rock climbing, photography, and football 🏈
+
+## 💼 Experience
+| | Role | What I did |
+|---|---|---|
+| 🚂 | **Wabtec** – Turbocharger Engineering Intern | Analyzed field and test data for an in-house turbo program; built MATLAB and VBA tools that cut processing from minutes to seconds |
+| 🧪 | **Bridgestone** – Materials Testing Co-op | Characterized polymers and raw materials |
+| 🤖 | **SASE Engineering Team** – Co-Lead | Led a 40-person team building a quadruped robot |
+
+## 🦾 Featured project
+**[Glove-Controlled Robotic Hand](../../robotic-hand)** – cable-driven, 3D-printed hand controlled by a sensor glove. Decision matrix → CAD → hand calcs → Ansys FEA → build → iteration.
+
+## 🧰 Tools & skills
+
+**CAD / CAE**
+<br/>
+<img src="https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+<img src="https://img.shields.io/badge/Siemens%20NX-009999?style=for-the-badge&logo=siemens&logoColor=white" />
+<img src="https://img.shields.io/badge/Fusion%20360-F15A24?style=for-the-badge&logo=autodesk&logoColor=white" />
+<img src="https://img.shields.io/badge/Ansys-FFB71B?style=for-the-badge&logoColor=black" />
+
+**Programming**
+<br/>
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+<img src="https://img.shields.io/badge/C++%20(Arduino)-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/VBA-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+**Manufacturing**
+<br/>
+<img src="https://img.shields.io/badge/3D%20Printing-555555?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Mill%20%26%20Lathe-555555?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CNC%20(Fusion%20CAM)-555555?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Sheet%20Metal-555555?style=for-the-badge" />
+
+## 📷 Through my lens
+<img src="assets/gallery.jpg" width="100%" alt="Photography gallery" />
