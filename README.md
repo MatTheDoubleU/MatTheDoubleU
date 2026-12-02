@@ -10,7 +10,9 @@
 ---
 
 ## 🛠️ About me
-- 🎓 **Mechanical Engineering** student at the **University of Florida** (Fall 2024)
+Hi I'm Matt and I am a **Mechanical Engineering** student at the **University of Florida** (Fall 2024).
+My hobbies are going to the gym, cooking pasta, photography, reading about cars, and watching shows.
+
 # Interests
 - 🚀 Industries: **Aerospace**/**Automotive**
 - 🔧 Specialities: **Thermal** or **propulsion**
@@ -21,7 +23,6 @@
 |---|---|---|
 | 🚂 | **Wabtec** – Turbocharger Engineering Intern | Analyzed field and test data for an in-house turbo program; built MATLAB and VBA tools that cut processing from minutes to seconds |
 | 🧪 | **Bridgestone** – Materials Testing Co-op | Characterized polymers and raw materials |
-| 🤖 | **SASE Engineering Team** – Co-Lead | Led a 40-person team building a quadruped robot |
 
 ## 🎓 Education
 **University of Florida** – The Herbert Wertheim College of Engineering
