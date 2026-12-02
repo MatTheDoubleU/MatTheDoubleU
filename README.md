@@ -15,7 +15,7 @@ My hobbies are going to the gym, cooking pasta, photography, reading about cars,
 
 # Interests
 - 🚀 Industries: **Aerospace**/**Automotive**
-- 🔧 Specialities: **Thermal** or **propulsion**
+- 🔧 Specialities: **Thermal** or **Propulsion**
 - ⚙️ Roles: **R&D**, **Testing**, or **Manufacturing**
 
 ## 💼 Experience
@@ -64,5 +64,5 @@ Bachelor of Science in Mechanical Engineering · Expected December 2028
 <img src="https://img.shields.io/badge/CNC%20(Fusion%20CAM)-555555?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Sheet%20Metal-555555?style=for-the-badge" />
 
-## 📷 Through my lens
+## 📷 Photos
 <img src="gallery.jpg" width="100%" alt="Photography gallery" />
