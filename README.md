@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.gif" width="100%" alt="Matt Tang banner" />
+<img src="banner.gif" width="100%" alt="Matthew Tang banner" />
 
 <a href="https://www.linkedin.com/in/matthew-j-tang/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.instagram.com/matts.pihs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -48,4 +48,4 @@
 <img src="https://img.shields.io/badge/Sheet%20Metal-555555?style=for-the-badge" />
 
 ## 📷 Through my lens
-<img src="assets/gallery.jpg" width="100%" alt="Photography gallery" />
+<img src="gallery.jpg" width="100%" alt="Photography gallery" />
