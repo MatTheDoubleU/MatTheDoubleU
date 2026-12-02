@@ -11,8 +11,10 @@
 
 ## 🛠️ About me
 - 🎓 **Mechanical Engineering** student at the **University of Florida** (Fall 2024)
-- 🚀 Hoping to work in **aerospace or automotive**, especially on **thermal and propulsion** systems
-- 🔧 Interested in R&D, testing, and manufacturing roles
+# Interests
+- 🚀 Industries: **Aerospace**/**Automotive**
+- 🔧 Specialities: **Thermal** or **propulsion**
+- ⚙️ Roles: **R&D**, **Testing**, or **Manufacturing**
 
 ## 💼 Experience
 | | Role | What I did |
