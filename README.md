@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="Matthew Tang banner" />
+<img src="banner.gif" width="100%" alt="Matthew J. Tang banner" />
 
 <a href="https://www.linkedin.com/in/matthew-j-tang/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.instagram.com/matts.pihs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
@@ -10,9 +10,9 @@
 ---
 
 ## 🛠️ About me
-- 🎓 Third-year **mechanical engineering** student at the **University of Florida**
-- 🔥 Interested in **propulsion, manufacturing, and hands-on testing**
-- 🧗 Outside of engineering: rock climbing, photography, and football 🏈
+- 🎓 **Mechanical Engineering** student at the **University of Florida** (Fall 2024)
+- 🚀 Hoping to work in **aerospace or automotive**, especially on **thermal and propulsion** systems
+- 🔧 Interested in R&D, testing, and manufacturing roles
 
 ## 💼 Experience
 | | Role | What I did |
