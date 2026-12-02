@@ -14,18 +14,16 @@ Hi I'm Matt and I am a **Mechanical Engineering** student at the **University of
 My hobbies are going to the gym, cooking pasta, photography, reading about cars, and watching shows.
 
 # Interests
-- 🚀 Industries: **Aerospace**/**Automotive**
-- 🔧 Specialities: **Thermal** or **Propulsion**
-- ⚙️ Roles: **R&D**, **Testing**, or **Manufacturing**
+- 🚀 **Industries**: Aerospace or Automotive
+- 🔧 **Specialities**: Thermal or Propulsion
+- ⚙️ **Roles**: R&D Testing or Manufacturing
 
 ## 💼 Experience
-| | Role | What I did |
-|---|---|---|
-| 🚂 | **Wabtec** – Turbocharger Engineering Intern | Analyzed field and test data for an in-house turbo program; built MATLAB and VBA tools that cut processing from minutes to seconds |
-| 🧪 | **Bridgestone** – Materials Testing Co-op | Characterized polymers and raw materials |
+- 🚂 **Wabtec** – Turbocharger Team Intern 
+- 🛞 **Bridgestone** – Materials Testing Co-op 
 
 ## 🎓 Education
-**University of Florida** – The Herbert Wertheim College of Engineering
+**University of Florida** 🐊 – The Herbert Wertheim College of Engineering
 <br/>
 Bachelor of Science in Mechanical Engineering · Expected December 2028
 
