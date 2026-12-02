@@ -10,8 +10,8 @@
 ---
 
 ## About me
-**Mechanical Engineering** student at the **University of Florida** (Fall 2024).
-My hobbies are going to the gym, cooking pasta, photography, reading about cars, and watching shows.
+**Mechanical Engineering** student at the **University of Florida** (Fall 2024). 
+My hobbies are going to the gym, cooking pasta, photography, reading about cars, and watching shows. Go birds
 
 # Interests
 - **Industries**: Aerospace or Automotive
