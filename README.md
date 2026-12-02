@@ -74,7 +74,7 @@ Bachelor of Science in Mechanical Engineering · Expected December 2028
 <tr>
 <td align="center"><a href="lake-22.jpg"><img src="lake-22_thumb.jpg" title="Lake 22, Washington" alt="Lake 22, Washington" width="260"/></a><br/><sub>📍 Lake 22, WA</sub></td>
 <td align="center"><a href="big-boy-4014.jpg"><img src="big-boy-4014_thumb.jpg" title="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" alt="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
-<td align="center"><a href="la-jolla.jpg"><img src="la-jolla_thumb.jpg" title="La Jolla Children's Pool, San Diego, CA" alt="La Jolla Children's Pool, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
+<td align="center"><a href="la-jolla.jpg"><img src="la-jolla_thumb.jpg" title="La Jolla, San Diego, CA" alt="La Jolla Children's Pool, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
 </tr>
 <tr>
 <td align="center"><a href="night-sky.jpg"><img src="night-sky_thumb.jpg" title="Orion over Gainesville, FL" alt="Orion over Gainesville, FL" width="260"/></a><br/><sub>📍 Gainesville, FL</sub></td>
