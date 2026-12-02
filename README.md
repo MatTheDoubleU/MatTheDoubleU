@@ -21,8 +21,22 @@
 | 🧪 | **Bridgestone** – Materials Testing Co-op | Characterized polymers and raw materials |
 | 🤖 | **SASE Engineering Team** – Co-Lead | Led a 40-person team building a quadruped robot |
 
-## 🦾 Featured project
-**[Glove-Controlled Robotic Hand](../../robotic-hand)** – cable-driven, 3D-printed hand controlled by a sensor glove. Decision matrix → CAD → hand calcs → Ansys FEA → build → iteration.
+## 🎓 Education
+**University of Florida** – The Herbert Wertheim College of Engineering
+<br/>
+Bachelor of Science in Mechanical Engineering · Expected December 2028
+
+**Relevant coursework**
+- EML2023 – Computer-Aided Graphics and Design
+- COP2271 – Computer Programming for Engineers (MATLAB)
+- ENC3246 – Professional Communication for Engineers
+- EGM2511 – Engineering Mechanics: Statics
+- EML3100 – Thermodynamics 1
+- EMA3010 – Materials
+- EGM3520 – Mechanics of Materials
+- EGM3344 – Introduction to Numerical Methods of Engineering Analysis
+- EML2322L – Design and Manufacturing Laboratory
+- EEL3003 – Elements of Electrical Engineering
 
 ## 🧰 Tools & skills
 
