@@ -67,27 +67,27 @@ Bachelor of Science in Mechanical Engineering · Expected December 2028
 
 <table>
 <tr>
-<td align="center"><a href="photos/erie-sunset.jpg"><img src="photos/erie-sunset_thumb.jpg" title="Sunset on Lake Erie, PA" alt="Sunset on Lake Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
-<td align="center"><a href="photos/nevada-desert.jpg"><img src="photos/nevada-desert_thumb.jpg" title="On the road from the Grand Canyon to Las Vegas" alt="On the road from the Grand Canyon to Las Vegas" width="260"/></a><br/><sub>📍 Near Hoover Dam</sub></td>
-<td align="center"><a href="photos/pittsburgh.jpg"><img src="photos/pittsburgh_thumb.jpg" title="Pittsburgh, PA" alt="Pittsburgh, PA" width="260"/></a><br/><sub>📍 Pittsburgh, PA</sub></td>
+<td align="center"><a href="erie-sunset.jpg"><img src="erie-sunset_thumb.jpg" title="Sunset on Lake Erie, PA" alt="Sunset on Lake Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
+<td align="center"><a href="nevada-desert.jpg"><img src="nevada-desert_thumb.jpg" title="On the road from the Grand Canyon to Las Vegas" alt="On the road from the Grand Canyon to Las Vegas" width="260"/></a><br/><sub>📍 Near Hoover Dam</sub></td>
+<td align="center"><a href="pittsburgh.jpg"><img src="pittsburgh_thumb.jpg" title="Pittsburgh, PA" alt="Pittsburgh, PA" width="260"/></a><br/><sub>📍 Pittsburgh, PA</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="photos/lake-22.jpg"><img src="photos/lake-22_thumb.jpg" title="Lake 22, Washington" alt="Lake 22, Washington" width="260"/></a><br/><sub>📍 Lake 22, WA</sub></td>
-<td align="center"><a href="photos/big-boy-4014.jpg"><img src="photos/big-boy-4014_thumb.jpg" title="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" alt="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
-<td align="center"><a href="photos/la-jolla.jpg"><img src="photos/la-jolla_thumb.jpg" title="La Jolla Children's Pool, San Diego, CA" alt="La Jolla Children's Pool, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
+<td align="center"><a href="lake-22.jpg"><img src="lake-22_thumb.jpg" title="Lake 22, Washington" alt="Lake 22, Washington" width="260"/></a><br/><sub>📍 Lake 22, WA</sub></td>
+<td align="center"><a href="big-boy-4014.jpg"><img src="big-boy-4014_thumb.jpg" title="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" alt="Union Pacific Big Boy 4014 steam locomotive, Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
+<td align="center"><a href="la-jolla.jpg"><img src="la-jolla_thumb.jpg" title="La Jolla Children's Pool, San Diego, CA" alt="La Jolla Children's Pool, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="photos/night-sky.jpg"><img src="photos/night-sky_thumb.jpg" title="Orion over Gainesville, FL" alt="Orion over Gainesville, FL" width="260"/></a><br/><sub>📍 Gainesville, FL</sub></td>
-<td align="center"><a href="photos/philly-skyline.jpg"><img src="photos/philly-skyline_thumb.jpg" title="Philadelphia skyline" alt="Philadelphia skyline" width="260"/></a><br/><sub>📍 Philadelphia, PA</sub></td>
-<td align="center"><a href="photos/sunset-cliffs.jpg"><img src="photos/sunset-cliffs_thumb.jpg" title="Coastal cliffs, San Diego, CA" alt="Coastal cliffs, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
+<td align="center"><a href="night-sky.jpg"><img src="night-sky_thumb.jpg" title="Orion over Gainesville, FL" alt="Orion over Gainesville, FL" width="260"/></a><br/><sub>📍 Gainesville, FL</sub></td>
+<td align="center"><a href="philly-skyline.jpg"><img src="philly-skyline_thumb.jpg" title="Philadelphia skyline" alt="Philadelphia skyline" width="260"/></a><br/><sub>📍 Philadelphia, PA</sub></td>
+<td align="center"><a href="sunset-cliffs.jpg"><img src="sunset-cliffs_thumb.jpg" title="Coastal cliffs, San Diego, CA" alt="Coastal cliffs, San Diego, CA" width="260"/></a><br/><sub>📍 San Diego, CA</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="photos/rainier.jpg"><img src="photos/rainier_thumb.jpg" title="Mount Rainier from Seattle, WA" alt="Mount Rainier from Seattle, WA" width="260"/></a><br/><sub>📍 Seattle, WA</sub></td>
-<td align="center"><a href="photos/erie-gull.jpg"><img src="photos/erie-gull_thumb.jpg" title="Gull over Lake Erie, PA" alt="Gull over Lake Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
-<td align="center"><a href="photos/flowers.jpg"><img src="photos/flowers_thumb.jpg" title="Los Angeles, CA" alt="Los Angeles, CA" width="260"/></a><br/><sub>📍 Los Angeles, CA</sub></td>
+<td align="center"><a href="rainier.jpg"><img src="rainier_thumb.jpg" title="Mount Rainier from Seattle, WA" alt="Mount Rainier from Seattle, WA" width="260"/></a><br/><sub>📍 Seattle, WA</sub></td>
+<td align="center"><a href="erie-gull.jpg"><img src="erie-gull_thumb.jpg" title="Gull over Lake Erie, PA" alt="Gull over Lake Erie, PA" width="260"/></a><br/><sub>📍 Erie, PA</sub></td>
+<td align="center"><a href="flowers.jpg"><img src="flowers_thumb.jpg" title="Los Angeles, CA" alt="Los Angeles, CA" width="260"/></a><br/><sub>📍 Los Angeles, CA</sub></td>
 </tr>
 <tr>
-<td align="center"><a href="photos/fall-leaves.jpg"><img src="photos/fall-leaves_thumb.jpg" title="Fall leaves, Seattle, WA" alt="Fall leaves, Seattle, WA" width="260"/></a><br/><sub>📍 Seattle, WA</sub></td>
-<td align="center"><a href="photos/moon.jpg"><img src="photos/moon_thumb.jpg" title="The moon from Gainesville, FL" alt="The moon from Gainesville, FL" width="260"/></a><br/><sub>📍 Gainesville, FL</sub></td>
+<td align="center"><a href="fall-leaves.jpg"><img src="fall-leaves_thumb.jpg" title="Fall leaves, Seattle, WA" alt="Fall leaves, Seattle, WA" width="260"/></a><br/><sub>📍 Seattle, WA</sub></td>
+<td align="center"><a href="moon.jpg"><img src="moon_thumb.jpg" title="The moon from Gainesville, FL" alt="The moon from Gainesville, FL" width="260"/></a><br/><sub>📍 Gainesville, FL</sub></td>
 </tr>
 </table>
