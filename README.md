@@ -16,7 +16,7 @@ My hobbies are going to the gym, cooking pasta, photography, reading about cars,
 # Interests
 - **Industries**: Aerospace or Automotive
 - **Specialities**: Thermal or Propulsion
-- **Roles**: R&D Testing or Manufacturing
+- **Roles**: R&D, Testing or Manufacturing
 
 ## Experience
 - **Wabtec** – Turbocharger Team Intern 
